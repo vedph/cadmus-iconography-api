@@ -1,5 +1,6 @@
 ## History
 
+- 2026-12-15: updated packages adding security pipeline.
 - 2026-11-14: ⚠️ upgraded to .NET 11.
 - 2026-10-02: updated packages.
 - 2026-01-17: updated packages.
